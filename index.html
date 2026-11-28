@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harini Sree C | Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #10091f, #241039, #42164d);
+    color: #fff;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(16, 9, 31, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #f0a6ff;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff8bd1;
+}
+
+/* COMMON SECTION */
+
+section {
+    min-height: 85vh;
+    padding: 100px 10%;
+    scroll-margin-top: 75px;
+}
+
+.heading {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+    color: #f0a6ff;
+}
+
+/* HOME SECTION */
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home-content h3 {
+    color: #f3a4ff;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin: 12px 0;
+    line-height: 1.2;
+}
+
+.home-content h2 {
+    color: #ff8bd1;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #d6c8e5;
+    line-height: 1.8;
+}
+
+.profile-image {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #e879f9;
+    box-shadow: 0 0 35px rgba(232, 121, 249, 0.45);
+    flex-shrink: 0;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #c026d3, #ec4899);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #e879f9;
+}
+
+/* COMMON CARDS */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(232, 121, 249, 0.3);
+    padding: 28px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #ec4899;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+    color: #f0a6ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #d6c8e5;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* ABOUT SECTION */
+
+#about .card {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* UPDATED SKILLS SECTION */
+
+.skills-subtitle {
+    color: #c4a6d8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skills-title {
+    text-align: center;
+    font-size: 38px;
+    color: #f0a6ff;
+    margin-bottom: 55px;
+}
+
+.skills-title span {
+    font-style: italic;
+    color: #d8a8ec;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-box {
+    background: #ffffff;
+    color: #302b45;
+    min-height: 135px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #ded9e8;
+    border-radius: 20px;
+    font-size: 17px;
+    font-weight: 700;
+    transition: 0.3s ease;
+    cursor: default;
+}
+
+.skill-box img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-7px);
+    border-color: #d18be9;
+    box-shadow: 0 8px 25px rgba(232,121,249,0.3);
+}
+
+.skill-box:hover img {
+    transform: scale(1.12);
+}
+
+.git-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.git-icons img {
+    width: 42px;
+    height: 42px;
+}
+
+/* PROJECTS SECTION */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.project-tech span {
+    background: rgba(192, 38, 211, 0.25);
+    border: 1px solid #c026d3;
+    color: #f5c7ff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 9px 20px;
+    background: linear-gradient(90deg, #c026d3, #ec4899);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.project-link:hover {
+    box-shadow: 0 0 15px #e879f9;
+}
+
+/* CERTIFICATES SECTION */
+
+.certificate img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+/* LET'S CONNECT SECTION */
+
+.connect-subtitle {
+    text-align: center;
+    color: #d6c8e5;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: -30px;
+    margin-bottom: 40px;
+}
+
+.contact-info {
+    text-align: center;
+    line-height: 2.5;
+    color: #e6d5f5;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(232,121,249,0.3);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+.contact-info a {
+    color: #f0a6ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-info a:hover {
+    color: #ff8bd1;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0,0,0,0.25);
+    color: #cbb7dc;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 850px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+    }
+
+    section {
+        padding: 75px 7%;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .skill-box {
+        min-height: 115px;
+        font-size: 15px;
+    }
+
+    .skill-box img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .skills-title {
+        font-size: 32px;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">Harini.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Let's Connect</a>
+    </nav>
+</header>
+
+
+<!-- HOME SECTION -->
+
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <h3>Hello, Welcome to My Portfolio</h3>
+
+        <h1>I'm Harini Sree C</h1>
+
+        <h2>B.Tech Information Technology Student</h2>
+
+        <p>
+            An enthusiastic IT student passionate about technology,
+            learning new skills and exploring innovative ideas.
+            I aim to become a successful IT professional and
+            contribute to real-world solutions.
+        </p>
+
+        <a href="#about" class="button">
+            Explore My Portfolio
+        </a>
+
+    </div>
+
+    <div class="profile-image">
+        <img src="profile.jpeg" alt="Harini Sree Profile Photo">
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="heading">About Me</h2>
+
+    <div class="card">
+
+        <h3>Who Am I?</h3>
+
+        <p>
+            I am Harini Sree C, a B.Tech Information Technology
+            student at Sathyabama Institute of Science and Technology.
+            I am interested in learning new technologies,
+            developing creative projects and improving my technical
+            and problem-solving abilities.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section id="education">
+
+    <h2 class="heading">Education</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>B.Tech - Information Technology</h3>
+            <p>Sathyabama Institute of Science and Technology</p>
+            <p>2nd Year</p>
+            <p>CGPA: 8.71</p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary Education</h3>
+            <p>Vivekananda Matriculation Higher Secondary School</p>
+            <p>Uthukottai</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- UPDATED SKILLS SECTION -->
+
+<section id="skills">
+
+    <p class="skills-subtitle">
+        WHAT I WORK WITH
+    </p>
+
+    <h2 class="skills-title">
+        My <span>Skills</span>
+    </h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Logo">
+            <span>C</span>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ Logo">
+            <span>C++</span>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java Logo">
+            <span>Java</span>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo">
+            <span>Python</span>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo">
+            <span>HTML</span>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo">
+            <span>CSS</span>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo">
+            <span>JavaScript</span>
+        </div>
+
+        <div class="skill-box">
+            <div class="git-icons">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git Logo">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub Logo">
+            </div>
+            <span>Git & GitHub</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="heading">My Projects</h2>
+
+    <div class="card-container">
+
+        <!-- PROJECT 1 -->
+
+        <div class="card">
+
+            <h3>SHE-SHIELD</h3>
+
+            <p>
+                Women Safety - Safe Campus Web Application.
+                This project focuses on improving campus safety
+                through emergency assistance and safety features.
+            </p>
+
+            <p>
+                Features include Emergency SOS, Safe Route Navigation,
+                Campus Safety Map, Emergency Contacts and Safety Alerts.
+            </p>
+
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="card">
+
+            <h3>Future Intern - Personal Portfolio Website</h3>
+
+            <p>
+                A personal portfolio website developed to showcase
+                my profile, educational background, technical skills,
+                projects and achievements.
+            </p>
+
+            <p>
+                The website provides a professional online presence
+                with a clean design, responsive layout and easy navigation.
+            </p>
+
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <p>
+                <strong>Project Type:</strong> Web Development
+            </p>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="card">
+
+            <h3>Student Lead Management System</h3>
+
+            <p>
+                A modern CRM-based web application designed
+                to manage student leads efficiently. It allows
+                users to add, search, track and manage student
+                leads with dashboard statistics for better
+                lead management.
+            </p>
+
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Lovable AI</span>
+            </div>
+
+            <a href="https://studentleadmanagementsystem.lovable.app/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+                View Project →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATES SECTION -->
+
+<section id="certificates">
+
+    <h2 class="heading">My Certificates</h2>
+
+    <div class="card-container">
+
+        <div class="card certificate">
+
+            <img src="certifications/nptel-python-for-data-science.jpeg"
+                 alt="NPTEL Python Certificate">
+
+            <h3>Python for Data Science</h3>
+            <p>NPTEL - 4 Week Course</p>
+            <p>January - February 2026</p>
+
+        </div>
+
+        <div class="card certificate">
+
+            <img src="certifications/shelix-2026-hackathon.jpeg"
+                 alt="SHELIX Hackathon Certificate">
+
+            <h3>SHELIX 2026</h3>
+            <p>24 Hours Hackathon Participation</p>
+            <p>7 - 8 September 2026</p>
+
+        </div>
+
+        <div class="card certificate">
+
+            <img src="certifications/sathyabama-ideathon.jpeg"
+                 alt="Sathyabama Ideathon Certificate">
+
+            <h3>Sathyabama Ideathon</h3>
+            <p>Participation Certificate</p>
+            <p>30 March 2026</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LET'S CONNECT SECTION -->
+
+<section id="contact">
+
+    <h2 class="heading">Let's Connect</h2>
+
+    <p class="connect-subtitle">
+        Have an idea or opportunity?
+        I'd love to hear from you!
+    </p>
+
+    <div class="contact-info">
+
+        <p>
+            Email:
+            <a href="mailto:harinisree113@gmail.com">
+                harinisree113@gmail.com
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/harini-sree-c-032697378"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit My LinkedIn
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/harinisree113-web"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit My GitHub
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 Harini Sree C | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
